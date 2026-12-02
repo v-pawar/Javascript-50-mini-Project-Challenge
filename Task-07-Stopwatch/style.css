@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.stopwatch-box {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stopwatch-box h1 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.timer {
+    background: #f4f6f9;
+    padding: 25px 10px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.timer h2 {
+    font-size: 45px;
+    color: #222;
+    letter-spacing: 3px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#startBtn {
+    background: #198754;
+}
+
+#pauseBtn {
+    background: #dc3545;
+}
+
+#resetBtn {
+    background: #222;
+}
+
+.buttons button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 400px) {
+    .timer h2 {
+        font-size: 34px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        padding: 11px 17px;
+    }
+}
